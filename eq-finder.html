@@ -186,7 +186,7 @@
   <header>
     <div class="eyebrow">Signal chain / THX fixed &middot; Sonar 10-band parametric</div>
     <h1>Find your curve.</h1>
-    <p class="sub">Type an artist. Get the preset built for how their mix actually sits — sub weight, mid scoop, top-end bite — tuned around your BlackShark's esports-first driver tuning. 10 fully parametric bands per preset now: custom frequency, gain, Q, and filter type (shelf/peaking/notch) per knob via SteelSeries Sonar.</p>
+    <p class="sub">Type an artist. Get the preset built for how their mix actually sits — sub weight, mid scoop, top-end bite — tuned around your ATH-M30x's esports-first driver tuning. 10 fully parametric bands per preset now: custom frequency, gain, Q, and filter type (shelf/peaking/notch) per knob via SteelSeries Sonar.</p>
 
     <div class="search-box">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke-width="2"/><path d="M21 21l-4.3-4.3" stroke-width="2" stroke-linecap="round"/></svg>
@@ -214,16 +214,16 @@ const PRESETS = {
     color: '#ff3860',
     note: 'Distorted, scooped mids, aggressive top-end. Sub still carries the weight, but the vocal-presence band (2-4kHz) is boosted enough to cut through the heavy bass instead of getting buried under it — a wide, gradual lift rather than an isolated spike, so it reads as present without sounding artificially "clarified."',
     bands: [
-      {freq:31.5, gain:7, q:0.65, type:'lowshelf'},
-      {freq:54, gain:8.5, q:1.15, type:'peaking'},
-      {freq:98, gain:5, q:1.0, type:'peaking'},
-      {freq:215, gain:-1.5, q:1.0, type:'peaking'},
-      {freq:445, gain:-2.5, q:1.2, type:'peaking'},
+      {freq:31.5, gain:8.5, q:0.65, type:'lowshelf'},
+      {freq:54, gain:8, q:1.15, type:'peaking'},
+      {freq:98, gain:4.5, q:1.0, type:'peaking'},
+      {freq:215, gain:1, q:1.0, type:'peaking'},
+      {freq:445, gain:-1.5, q:1.2, type:'peaking'},
       {freq:880, gain:-1.5, q:1.3, type:'peaking'},
-      {freq:2250, gain:3.5, q:0.9, type:'peaking'},
-      {freq:4150, gain:2.5, q:0.85, type:'peaking'},
-      {freq:8400, gain:5.5, q:0.85, type:'peaking'},
-      {freq:15800, gain:6.5, q:0.7, type:'highshelf'}
+      {freq:2250, gain:1, q:0.9, type:'peaking'},
+      {freq:4150, gain:3.5, q:0.85, type:'peaking'},
+      {freq:8400, gain:2.5, q:0.85, type:'peaking'},
+      {freq:15800, gain:2.5, q:0.7, type:'highshelf'}
     ],
     artists: ['Yeat','Playboi Carti','Ken Carson','Destroy Lonely','Homixide Gang','HXG','Slayr','Nine Vicious','Zukenee','Sk8star','Slump6s','EsDeeKid','Cochise','ApolloRed1','Tezzus','diamond*','Rich Amiri','OsamaSon','ian','PlaqueBoyMax','Lil Uzi Vert','Trippie Redd','Juice WRLD','Camo!','BKTHERULA',"Pz'",'1300SAINT','Lancey Foux','2slimey','2hollis','Untiljapan','hako','khel','Yit','DC The Don']
   },
@@ -233,16 +233,16 @@ const PRESETS = {
     color: '#22d3ee',
     note: 'Glitchy, melodic, emo-tinged — rooted in Drain Gang/hyperpop, not the harsh distortion of straight rage. Lighter scoop keeps the melodic vocal delivery intact while a raised, extended top shelf gives glitch synths and digital percussion room to sparkle.',
     bands: [
-      {freq:38, gain:2.5, q:0.7, type:'lowshelf'},
-      {freq:63, gain:3.5, q:1.0, type:'peaking'},
-      {freq:135, gain:-1.5, q:1.05, type:'peaking'},
-      {freq:355, gain:-5.5, q:1.45, type:'peaking'},
+      {freq:38, gain:3, q:0.7, type:'lowshelf'},
+      {freq:63, gain:3, q:1.0, type:'peaking'},
+      {freq:135, gain:-2.5, q:1.05, type:'peaking'},
+      {freq:355, gain:-3.5, q:1.45, type:'peaking'},
       {freq:710, gain:-4.5, q:2.3, type:'notch'},
-      {freq:1150, gain:2.5, q:1.0, type:'peaking'},
-      {freq:2450, gain:5.5, q:1.05, type:'peaking'},
-      {freq:5100, gain:6.5, q:0.9, type:'peaking'},
-      {freq:9800, gain:7.5, q:0.9, type:'peaking'},
-      {freq:17200, gain:8.5, q:0.7, type:'highshelf'}
+      {freq:1150, gain:2, q:1.0, type:'peaking'},
+      {freq:2450, gain:3.5, q:1.05, type:'peaking'},
+      {freq:5100, gain:7.5, q:0.9, type:'peaking'},
+      {freq:9800, gain:3.5, q:0.9, type:'peaking'},
+      {freq:17200, gain:5.5, q:0.7, type:'highshelf'}
     ],
     artists: ['Midwxst','vax','Lucy Bedroque','ezcodylee','prettifun','Slayr','2hollis','khel','Kuru','hako','Yit']
   },
@@ -253,15 +253,15 @@ const PRESETS = {
     note: 'Feeling-forward, guitar-tinged. A tighter-Q lift at 1.3kHz targets vocal rasp and emotion specifically instead of a broad boost.',
     bands: [
       {freq:44, gain:2.5, q:0.7, type:'lowshelf'},
-      {freq:72, gain:3.5, q:1.0, type:'peaking'},
+      {freq:72, gain:3, q:1.0, type:'peaking'},
       {freq:165, gain:2.5, q:1.0, type:'peaking'},
-      {freq:375, gain:-2.5, q:1.65, type:'notch'},
+      {freq:375, gain:-1, q:1.65, type:'notch'},
       {freq:760, gain:2.5, q:1.05, type:'peaking'},
-      {freq:1280, gain:4.5, q:1.15, type:'peaking'},
-      {freq:2350, gain:3.5, q:1.0, type:'peaking'},
-      {freq:3950, gain:2.5, q:1.0, type:'peaking'},
-      {freq:7900, gain:2.5, q:0.9, type:'peaking'},
-      {freq:14800, gain:2.5, q:0.7, type:'highshelf'}
+      {freq:1280, gain:3.5, q:1.15, type:'peaking'},
+      {freq:2350, gain:1, q:1.0, type:'peaking'},
+      {freq:3950, gain:3.5, q:1.0, type:'peaking'},
+      {freq:7900, gain:1, q:0.9, type:'peaking'},
+      {freq:14800, gain:-1.5, q:0.7, type:'highshelf'}
     ],
     artists: ['Juice WRLD','XXXTentacion','Trippie Redd','Ski Mask The Slump God','Polo G','NBA YoungBoy','Untiljapan','Dro Kenji','Bladee','The Kid Laroi','MGK']
   },
@@ -271,16 +271,16 @@ const PRESETS = {
     color: '#38bdf8',
     note: 'Moody, ad-lib-heavy, spacious. Punchy without scooping — vocals and ad-libs stay in the mix.',
     bands: [
-      {freq:37, gain:4.5, q:0.7, type:'lowshelf'},
-      {freq:62, gain:5.5, q:1.0, type:'peaking'},
-      {freq:128, gain:3.5, q:1.0, type:'peaking'},
-      {freq:295, gain:0.5, q:1.0, type:'peaking'},
-      {freq:545, gain:-3.5, q:1.85, type:'notch'},
+      {freq:37, gain:5, q:0.7, type:'lowshelf'},
+      {freq:62, gain:5, q:1.0, type:'peaking'},
+      {freq:128, gain:2.5, q:1.0, type:'peaking'},
+      {freq:295, gain:4, q:1.0, type:'peaking'},
+      {freq:545, gain:-3, q:1.85, type:'notch'},
       {freq:980, gain:-2.5, q:1.0, type:'peaking'},
-      {freq:1980, gain:2.5, q:1.0, type:'peaking'},
-      {freq:4450, gain:3.5, q:0.9, type:'peaking'},
-      {freq:8900, gain:5.5, q:0.9, type:'peaking'},
-      {freq:15900, gain:6.5, q:0.7, type:'highshelf'}
+      {freq:1980, gain:0, q:1.0, type:'peaking'},
+      {freq:4450, gain:4.5, q:0.9, type:'peaking'},
+      {freq:8900, gain:1.5, q:0.9, type:'peaking'},
+      {freq:15900, gain:2.5, q:0.7, type:'highshelf'}
     ],
     artists: ['Hunxho','Sosocamo','Don Toliver','Travis Scott','Drake','Kanye West','Juice WRLD','PartyNextDoor','Lucki','Slimesito','Talinwya','pxnn','SoFaygo','Summrs','Lil Yachty','Oksurf','King Swagga','Dro Kenji','Bladee']
   },
@@ -290,16 +290,16 @@ const PRESETS = {
     color: '#facc15',
     note: 'Hi-hat-forward, ad-lib call-and-response. A sharp notch at 420Hz keeps hats snappy vs. the 808 — more surgical than the old flat 400Hz cut.',
     bands: [
-      {freq:34.5, gain:6.5, q:0.7, type:'lowshelf'},
-      {freq:57, gain:8.5, q:1.05, type:'peaking'},
-      {freq:112, gain:2.5, q:1.0, type:'peaking'},
-      {freq:245, gain:-3.5, q:1.15, type:'peaking'},
-      {freq:415, gain:-7.5, q:1.65, type:'peaking'},
+      {freq:34.5, gain:7.5, q:0.7, type:'lowshelf'},
+      {freq:57, gain:8, q:1.05, type:'peaking'},
+      {freq:112, gain:1.5, q:1.0, type:'peaking'},
+      {freq:245, gain:0.5, q:1.15, type:'peaking'},
+      {freq:415, gain:-6.5, q:1.65, type:'peaking'},
       {freq:890, gain:-2.5, q:1.85, type:'notch'},
-      {freq:2250, gain:5.5, q:1.0, type:'peaking'},
-      {freq:4450, gain:4.5, q:1.0, type:'peaking'},
-      {freq:8450, gain:5.5, q:0.9, type:'peaking'},
-      {freq:14900, gain:4.5, q:0.7, type:'highshelf'}
+      {freq:2250, gain:3, q:1.0, type:'peaking'},
+      {freq:4450, gain:5.5, q:1.0, type:'peaking'},
+      {freq:8450, gain:2.5, q:0.9, type:'peaking'},
+      {freq:14900, gain:0.5, q:0.7, type:'highshelf'}
     ],
     artists: ['Migos','Offset','Quavo','Takeoff','21 Savage','Key Glock','Moneybagg Yo','Future','Young Thug','Gunna','Lil Baby','Metro Boomin','NBA YoungBoy','Honest','Rylo Rodriguez','42 Dugg','Lil Gotit','Veeze','Draft Day','Dc2Trill','Karrahbooo','Lackvill','That Mexican OT','Glokk40Spaz']
   },
@@ -309,16 +309,16 @@ const PRESETS = {
     color: '#fb923c',
     note: 'Raw, rolling sub weight rather than distortion-based rage bass. Wide-Q low shelf plus three stacked bass peaks build a broader, rounder low end instead of one spiked band.',
     bands: [
-      {freq:29, gain:9.5, q:0.65, type:'lowshelf'},
-      {freq:49, gain:9.5, q:1.0, type:'peaking'},
-      {freq:88, gain:6.5, q:1.0, type:'peaking'},
-      {freq:178, gain:2.5, q:1.0, type:'peaking'},
-      {freq:345, gain:-2.5, q:1.05, type:'peaking'},
+      {freq:29, gain:11.5, q:0.65, type:'lowshelf'},
+      {freq:49, gain:9, q:1.0, type:'peaking'},
+      {freq:88, gain:6, q:1.0, type:'peaking'},
+      {freq:178, gain:3, q:1.0, type:'peaking'},
+      {freq:345, gain:-0.5, q:1.05, type:'peaking'},
       {freq:795, gain:-1.5, q:1.0, type:'peaking'},
-      {freq:1950, gain:1.5, q:1.0, type:'peaking'},
-      {freq:3950, gain:1.5, q:1.0, type:'peaking'},
-      {freq:7900, gain:1.5, q:0.9, type:'peaking'},
-      {freq:14500, gain:0, q:0.6, type:'lowpass'}
+      {freq:1950, gain:-1, q:1.0, type:'peaking'},
+      {freq:3950, gain:2.5, q:1.0, type:'peaking'},
+      {freq:7900, gain:0, q:0.9, type:'peaking'},
+      {freq:14500, gain:-4, q:0.6, type:'lowpass'}
     ],
     artists: ['BigXthaPlug','That Mexican OT']
   },
@@ -329,15 +329,15 @@ const PRESETS = {
     note: 'Live instrumentation, vocal-forward. No scoop — presence and warmth stay untouched, everything flat above the low-mids.',
     bands: [
       {freq:41, gain:3.5, q:0.7, type:'lowshelf'},
-      {freq:64, gain:4.5, q:1.0, type:'peaking'},
-      {freq:138, gain:3.5, q:1.0, type:'peaking'},
-      {freq:315, gain:-3.5, q:1.85, type:'notch'},
-      {freq:645, gain:2.5, q:1.05, type:'peaking'},
+      {freq:64, gain:4, q:1.0, type:'peaking'},
+      {freq:138, gain:2.5, q:1.0, type:'peaking'},
+      {freq:315, gain:-0.5, q:1.85, type:'notch'},
+      {freq:645, gain:3, q:1.05, type:'peaking'},
       {freq:1080, gain:3.5, q:1.0, type:'peaking'},
-      {freq:2180, gain:1.5, q:1.0, type:'peaking'},
-      {freq:3980, gain:0, q:1.0, type:'peaking'},
-      {freq:7950, gain:-1.5, q:0.9, type:'peaking'},
-      {freq:14700, gain:0, q:0.7, type:'lowpass'}
+      {freq:2180, gain:-1, q:1.0, type:'peaking'},
+      {freq:3980, gain:1, q:1.0, type:'peaking'},
+      {freq:7950, gain:-3, q:0.9, type:'peaking'},
+      {freq:14700, gain:-4, q:0.7, type:'lowpass'}
     ],
     artists: ['Frank Ocean','Tyler The Creator','Amine','Lil Yachty','The Weeknd','4rif','Jack Harlow','F3miii']
   },
@@ -347,16 +347,16 @@ const PRESETS = {
     color: '#f97316',
     note: 'Moodier, bass-heavy, hypnotic style — distinct from the jazzier Warm/Alt-R&B lane. Deeper sub shelf than alt-R&B, breathy intimate vocal presence at 1kHz, smooth top shelf with no bite.',
     bands: [
-      {freq:31.5, gain:4.5, q:0.7, type:'lowshelf'},
-      {freq:54, gain:6.5, q:1.0, type:'peaking'},
-      {freq:108, gain:2.5, q:1.0, type:'peaking'},
-      {freq:275, gain:-2.5, q:1.75, type:'notch'},
-      {freq:595, gain:1.5, q:1.0, type:'peaking'},
+      {freq:31.5, gain:6, q:0.7, type:'lowshelf'},
+      {freq:54, gain:6, q:1.0, type:'peaking'},
+      {freq:108, gain:1.5, q:1.0, type:'peaking'},
+      {freq:275, gain:1.5, q:1.75, type:'notch'},
+      {freq:595, gain:2, q:1.0, type:'peaking'},
       {freq:985, gain:4.5, q:1.0, type:'peaking'},
-      {freq:2180, gain:2.5, q:1.0, type:'peaking'},
-      {freq:3950, gain:1.5, q:1.0, type:'peaking'},
-      {freq:7900, gain:2.5, q:0.9, type:'peaking'},
-      {freq:13800, gain:2.5, q:0.7, type:'highshelf'}
+      {freq:2180, gain:0, q:1.0, type:'peaking'},
+      {freq:3950, gain:2.5, q:1.0, type:'peaking'},
+      {freq:7900, gain:1, q:0.9, type:'peaking'},
+      {freq:13800, gain:-1.5, q:0.7, type:'highshelf'}
     ],
     artists: ['PartyNextDoor','Drake','SZA','6LACK','Future','Tyler The Creator','The Weeknd','XXXTentacion','Don Toliver','Travis Scott','Kanye West','Frank Ocean','4rif','Jack Harlow','The Kid Laroi','Trippie Redd','Michael Jackson']
   },
@@ -367,15 +367,15 @@ const PRESETS = {
     note: 'Guitar-and-kit driven, not sub-bass reliant. A tight notch at 320Hz clears guitar mud instead of a broad low-mid cut, pushes vocal snarl and cymbal shimmer instead.',
     bands: [
       {freq:46, gain:0, q:0.8, type:'highpass'},
-      {freq:69, gain:2.5, q:1.0, type:'peaking'},
-      {freq:148, gain:2.5, q:1.0, type:'peaking'},
-      {freq:315, gain:-4.5, q:1.45, type:'peaking'},
-      {freq:595, gain:3.5, q:1.15, type:'peaking'},
-      {freq:1180, gain:5.5, q:1.15, type:'peaking'},
-      {freq:2450, gain:5.5, q:1.0, type:'peaking'},
-      {freq:4950, gain:4.5, q:1.0, type:'peaking'},
-      {freq:8850, gain:5.5, q:0.9, type:'peaking'},
-      {freq:15700, gain:5.5, q:0.7, type:'highshelf'}
+      {freq:69, gain:2, q:1.0, type:'peaking'},
+      {freq:148, gain:1.5, q:1.0, type:'peaking'},
+      {freq:315, gain:-1.5, q:1.45, type:'peaking'},
+      {freq:595, gain:4, q:1.15, type:'peaking'},
+      {freq:1180, gain:5, q:1.15, type:'peaking'},
+      {freq:2450, gain:3.5, q:1.0, type:'peaking'},
+      {freq:4950, gain:5.5, q:1.0, type:'peaking'},
+      {freq:8850, gain:1.5, q:0.9, type:'peaking'},
+      {freq:15700, gain:1.5, q:0.7, type:'highshelf'}
     ],
     artists: ['MGK','Lovejoy','Panic! At The Disco','Miley Cyrus','Olivia Rodrigo','Julia Wolf']
   },
@@ -386,15 +386,15 @@ const PRESETS = {
     note: 'Built to translate cleanly on phone speakers and earbuds. No hard scoop — gentle vocal-presence lift and extra top-end sparkle for a polished, radio-ready sheen.',
     bands: [
       {freq:41, gain:4.5, q:0.7, type:'lowshelf'},
-      {freq:64, gain:5.5, q:1.0, type:'peaking'},
-      {freq:138, gain:2.5, q:1.0, type:'peaking'},
-      {freq:345, gain:-3.5, q:1.65, type:'notch'},
+      {freq:64, gain:5, q:1.0, type:'peaking'},
+      {freq:138, gain:1.5, q:1.0, type:'peaking'},
+      {freq:345, gain:-1.5, q:1.65, type:'notch'},
       {freq:695, gain:0.5, q:1.0, type:'peaking'},
-      {freq:1180, gain:2.5, q:1.0, type:'peaking'},
-      {freq:2350, gain:4.5, q:1.0, type:'peaking'},
-      {freq:4950, gain:5.5, q:1.0, type:'peaking'},
-      {freq:9900, gain:5.5, q:0.9, type:'peaking'},
-      {freq:15900, gain:5.5, q:0.7, type:'highshelf'}
+      {freq:1180, gain:2, q:1.0, type:'peaking'},
+      {freq:2350, gain:2, q:1.0, type:'peaking'},
+      {freq:4950, gain:6.5, q:1.0, type:'peaking'},
+      {freq:9900, gain:1.5, q:0.9, type:'peaking'},
+      {freq:15900, gain:1.5, q:0.7, type:'highshelf'}
     ],
     artists: ['The Kid Laroi','salem ilese','Miley Cyrus','Jack Harlow','Olivia Rodrigo','Juice WRLD','Amine','Drake','Michael Jackson','Julia Wolf','Lil Tecca','DC The Don']
   },
@@ -404,16 +404,16 @@ const PRESETS = {
     color: '#f472b6',
     note: 'Dense verses, live-band + sample warmth. 400Hz stays a small boost instead of a cut, keeping sample warmth and low-mid body under the verses.',
     bands: [
-      {freq:34, gain:0, q:0.7, type:'highpass'},
-      {freq:64, gain:6.5, q:1.0, type:'peaking'},
-      {freq:148, gain:3.5, q:1.0, type:'peaking'},
-      {freq:395, gain:1.5, q:1.0, type:'peaking'},
+      {freq:34, gain:1, q:0.7, type:'highpass'},
+      {freq:64, gain:6, q:1.0, type:'peaking'},
+      {freq:148, gain:2.5, q:1.0, type:'peaking'},
+      {freq:395, gain:3, q:1.0, type:'peaking'},
       {freq:745, gain:2.5, q:1.0, type:'peaking'},
-      {freq:1180, gain:4.5, q:1.0, type:'peaking'},
-      {freq:2180, gain:2.5, q:1.0, type:'peaking'},
-      {freq:3950, gain:1.5, q:1.0, type:'peaking'},
-      {freq:7900, gain:0.5, q:0.9, type:'peaking'},
-      {freq:13900, gain:0, q:0.7, type:'lowpass'}
+      {freq:1180, gain:4, q:1.0, type:'peaking'},
+      {freq:2180, gain:0, q:1.0, type:'peaking'},
+      {freq:3950, gain:2.5, q:1.0, type:'peaking'},
+      {freq:7900, gain:-1, q:0.9, type:'peaking'},
+      {freq:13900, gain:-4, q:0.7, type:'lowpass'}
     ],
     artists: ['J. Cole','Kendrick Lamar','JID','Baby Keem','IDK','Kenny Mason','A$AP Rocky','Kanye West','ARDN','Cordae','Tyler The Creator']
   },
@@ -424,15 +424,15 @@ const PRESETS = {
     note: 'Live band, funk bass grooves, horns. Warm low-end punch and bright analog top-end instead of any scoop — this production was built for full-range speakers, not a bass-forward curve.',
     bands: [
       {freq:44, gain:4.5, q:0.7, type:'lowshelf'},
-      {freq:69, gain:6.5, q:1.0, type:'peaking'},
-      {freq:148, gain:4.5, q:1.0, type:'peaking'},
-      {freq:345, gain:2.5, q:1.0, type:'peaking'},
+      {freq:69, gain:6, q:1.0, type:'peaking'},
+      {freq:148, gain:3.5, q:1.0, type:'peaking'},
+      {freq:345, gain:4.5, q:1.0, type:'peaking'},
       {freq:695, gain:2.5, q:1.0, type:'peaking'},
-      {freq:1180, gain:2.5, q:1.0, type:'peaking'},
-      {freq:2350, gain:2.5, q:1.0, type:'peaking'},
-      {freq:4450, gain:2.5, q:1.0, type:'peaking'},
-      {freq:8900, gain:2.5, q:0.9, type:'peaking'},
-      {freq:14800, gain:0, q:0.6, type:'lowpass'}
+      {freq:1180, gain:2, q:1.0, type:'peaking'},
+      {freq:2350, gain:0, q:1.0, type:'peaking'},
+      {freq:4450, gain:3.5, q:1.0, type:'peaking'},
+      {freq:8900, gain:-1.5, q:0.9, type:'peaking'},
+      {freq:14800, gain:-4, q:0.6, type:'lowpass'}
     ],
     artists: ['Michael Jackson']
   },
@@ -442,16 +442,16 @@ const PRESETS = {
     color: '#a7f3d0',
     note: 'Sparse, vocal-and-guitar/piano driven. Minimal bass need, gentle natural lift through the vocal range — no scooping, nothing aggressive.',
     bands: [
-      {freq:39, gain:0, q:0.7, type:'highpass'},
+      {freq:39, gain:0.5, q:0.7, type:'highpass'},
       {freq:79, gain:2.5, q:1.0, type:'peaking'},
-      {freq:158, gain:1.5, q:1.0, type:'peaking'},
-      {freq:345, gain:0.5, q:1.0, type:'peaking'},
+      {freq:158, gain:1, q:1.0, type:'peaking'},
+      {freq:345, gain:2.5, q:1.0, type:'peaking'},
       {freq:695, gain:1.5, q:1.0, type:'peaking'},
-      {freq:1180, gain:2.5, q:1.0, type:'peaking'},
-      {freq:2180, gain:2.5, q:1.0, type:'peaking'},
-      {freq:3950, gain:1.5, q:1.0, type:'peaking'},
-      {freq:7900, gain:1.5, q:0.9, type:'peaking'},
-      {freq:15900, gain:0, q:0.7, type:'lowpass'}
+      {freq:1180, gain:2, q:1.0, type:'peaking'},
+      {freq:2180, gain:0, q:1.0, type:'peaking'},
+      {freq:3950, gain:2.5, q:1.0, type:'peaking'},
+      {freq:7900, gain:0, q:0.9, type:'peaking'},
+      {freq:15900, gain:-4, q:0.7, type:'lowpass'}
     ],
     artists: ['Alec Benjamin','Em Beihold']
   },
@@ -461,16 +461,16 @@ const PRESETS = {
     color: '#94a3b8',
     note: 'Dark, sparse, sliding 808s with room to breathe — low-mids pulled back so the bass slides read clearly, crisp but not harsh hi-hats, moderate vocal presence over a mostly minor-key, moody backdrop.',
     bands: [
-      {freq:30, gain:7, q:0.65, type:'lowshelf'},
-      {freq:50, gain:6, q:1.1, type:'peaking'},
-      {freq:90, gain:2, q:1.0, type:'peaking'},
-      {freq:200, gain:-3, q:1.2, type:'peaking'},
-      {freq:400, gain:-2, q:1.1, type:'peaking'},
+      {freq:30, gain:9, q:0.65, type:'lowshelf'},
+      {freq:50, gain:5.5, q:1.1, type:'peaking'},
+      {freq:90, gain:1.5, q:1.0, type:'peaking'},
+      {freq:200, gain:-1.5, q:1.2, type:'peaking'},
+      {freq:400, gain:-0.5, q:1.1, type:'peaking'},
       {freq:800, gain:1, q:1.0, type:'peaking'},
-      {freq:1500, gain:3, q:1.0, type:'peaking'},
+      {freq:1500, gain:1.5, q:1.0, type:'peaking'},
       {freq:3000, gain:3, q:1.0, type:'peaking'},
-      {freq:6000, gain:4, q:0.9, type:'peaking'},
-      {freq:12000, gain:3, q:0.75, type:'highshelf'}
+      {freq:6000, gain:5, q:0.9, type:'peaking'},
+      {freq:12000, gain:-1, q:0.75, type:'highshelf'}
     ],
     artists: ['Central Cee']
   },
@@ -480,35 +480,54 @@ const PRESETS = {
     color: '#5eead4',
     note: 'Warm, groove-forward, built around a shuffled 2-step feel. Rounder low end than trap, present vocal chops/samples, airy shimmer on the shuffled hi-hats rather than aggressive brightness.',
     bands: [
-      {freq:40, gain:4, q:0.7, type:'lowshelf'},
-      {freq:65, gain:5, q:1.0, type:'peaking'},
-      {freq:120, gain:3, q:1.0, type:'peaking'},
-      {freq:250, gain:1, q:1.0, type:'peaking'},
-      {freq:500, gain:1, q:1.0, type:'peaking'},
+      {freq:40, gain:4.5, q:0.7, type:'lowshelf'},
+      {freq:65, gain:4.5, q:1.0, type:'peaking'},
+      {freq:120, gain:2, q:1.0, type:'peaking'},
+      {freq:250, gain:5, q:1.0, type:'peaking'},
+      {freq:500, gain:1.5, q:1.0, type:'peaking'},
       {freq:900, gain:2, q:1.0, type:'peaking'},
-      {freq:1800, gain:2, q:1.0, type:'peaking'},
-      {freq:3500, gain:3, q:0.95, type:'peaking'},
-      {freq:7000, gain:3, q:0.9, type:'peaking'},
-      {freq:14000, gain:4, q:0.7, type:'highshelf'}
+      {freq:1800, gain:-0.5, q:1.0, type:'peaking'},
+      {freq:3500, gain:4, q:0.95, type:'peaking'},
+      {freq:7000, gain:4, q:0.9, type:'peaking'},
+      {freq:14000, gain:0, q:0.7, type:'highshelf'}
     ],
     artists: ['Fred again...']
   },
-  universal: {
-    label: 'All Presets / Universal Blend',
-    folders: ['(spans every folder — not genre-specific, an all-purpose average of the other 14 presets)'],
-    color: '#e2e8f0',
-    note: 'A mathematical average of all 14 other presets\' band values, frequency-matched position by position — a gentle, broadly-flattering curve for when you don\'t want to switch presets per song. Boosted sub/low-bass, mild low-mid dip, present highs. Not tuned for any one genre, so it\'s a compromise everywhere rather than ideal anywhere.',
+  asianpop: {
+    label: 'K-Pop / J-Pop / Asian Pop & Rap',
+    folders: ['K-Pop & J-Pop', 'K-Rap, J-Rap & Asian Hip-Hop'],
+    color: '#f472b6',
+    note: 'Built from your playlists (K-pop dominant: JENNIE, NewJeans, LE SSERAFIM, KATSEYE, BLACKPINK, aespa, ILLIT, TWICE) plus J-pop, anime/vocaloid, city pop and J-rap. These masters run loud (about -6 dB) but vocal-forward and mostly sung, so bass stays tight rather than huge (lighter than the trap presets), with a little 100-150 Hz warmth for city-pop bass guitar, a 300 Hz mud clear for stacked vocals, modest 2-4 kHz presence (K-pop sibilance plus the M30x upper-mid push), a dip at 8 kHz, and only a mild top-end trim so softer city-pop and vaporwave do not go dull.',
     bands: [
       {freq:37.4, gain:4, q:0.75, type:'lowshelf'},
-      {freq:62.3, gain:5.5, q:1.0, type:'peaking'},
-      {freq:128.1, gain:3, q:1.0, type:'peaking'},
-      {freq:296.5, gain:-1.5, q:1.0, type:'peaking'},
-      {freq:585.7, gain:-0.5, q:1.0, type:'peaking'},
-      {freq:1042.7, gain:2, q:1.0, type:'peaking'},
-      {freq:2160, gain:3, q:0.95, type:'peaking'},
-      {freq:4182, gain:3, q:0.9, type:'peaking'},
-      {freq:8243.3, gain:3.5, q:0.85, type:'peaking'},
-      {freq:14920, gain:3.5, q:0.7, type:'highshelf'}
+      {freq:62.3, gain:2, q:1.0, type:'peaking'},
+      {freq:128.1, gain:1, q:1.0, type:'peaking'},
+      {freq:296.5, gain:-0.5, q:1.0, type:'peaking'},
+      {freq:585.7, gain:0, q:1.0, type:'peaking'},
+      {freq:1042.7, gain:1, q:1.0, type:'peaking'},
+      {freq:2160, gain:-1, q:0.95, type:'peaking'},
+      {freq:4182, gain:2.5, q:0.9, type:'peaking'},
+      {freq:8243.3, gain:-3.5, q:0.85, type:'peaking'},
+      {freq:14920, gain:-2, q:0.7, type:'highshelf'}
+    ],
+    artists: ['JENNIE', 'NewJeans', 'LE SSERAFIM', 'Moe Shop', 'KATSEYE', 'BLACKPINK', 'Aests', 'LISA', 'FIFTY FIFTY', 'BTS', 'aespa', 'ILLIT', 'TWICE', 'Macross 82-99', 'Junko Ohashi', 'Anri', 'Yung Bae', 'Android52', 'ROSÉ', 'Soushi Sakiyama', 'Tatsuya Kitani', 'Dangle', 'Jung Kook', 'Eve', 'Seishirou Scarlatti', 'Light Amity', 'MUSASHI PROJECT', 'Who-ya Extended', 'mellowthemanic', 'XG', 'SUGA', 'j-hope', 'keshi']
+  },
+  universal: {
+    label: 'All Presets / Universal Blend',
+    folders: ['(spans every folder — not genre-specific, an all-purpose average of 11 core presets: Rage, Digicore, Emo, Atmospheric Melodic Trap, Southern Trap, Warm Alt-R&B, R&B, Pop-Punk, Pop, Lyrical/Boom-Bap, UK Drill)'],
+    color: '#e2e8f0',
+    note: 'A mathematical average of 11 core presets\' band values (Rage, Digicore, Emo, Atmospheric Melodic Trap, Southern Trap, Warm Alt-R&B, R&B, Pop-Punk, Pop, Lyrical/Boom-Bap, UK Drill), frequency-matched position by position. A broadly-flattering curve for when you don\'t want to switch presets per song. Not tuned for any one genre, so it\'s a compromise everywhere rather than ideal anywhere. Heavy Southern Bass, Classic Pop/Funk/Soul, Acoustic, UK Garage and Asian Pop/Rap are not part of the blend.',
+    bands: [
+      {freq:37.1, gain:4.5, q:0.7, type:'lowshelf'},
+      {freq:61.2, gain:5, q:1.05, type:'peaking'},
+      {freq:128, gain:2, q:1, type:'peaking'},
+      {freq:302.7, gain:0, q:1.4, type:'peaking'},
+      {freq:595.5, gain:0, q:1.3, type:'peaking'},
+      {freq:1053.2, gain:1.5, q:1.15, type:'peaking'},
+      {freq:2192.7, gain:1.5, q:1, type:'peaking'},
+      {freq:4261.8, gain:4, q:0.95, type:'peaking'},
+      {freq:8359.1, gain:1.5, q:0.9, type:'peaking'},
+      {freq:14963.6, gain:0, q:0.7, type:'highshelf'}
     ],
     artists: []
   }
@@ -912,6 +931,51 @@ folderToggleEl.addEventListener('click', () => {
   }
 });
 
+// ============================================================
+// MUSIC STATS APP BRIDGE  (additive only - this page works the same on its own)
+// The Music Stats App reads PRESETS/ARTIST_MAP live through window.EQ_API, so
+// anything you add above (artists, presets, folders) shows up there automatically.
+// Bump EQ_VERSION whenever you change presets so the host reloads this page.
+// ============================================================
+const EQ_VERSION = '2026-12-04-m30x';
+const eqNorm = s => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+window.EQ_API = {
+  version: EQ_VERSION,
+  presets: PRESETS,
+  // exact (accent/case/punctuation-insensitive) artist match -> every preset they appear in
+  lookup(name){
+    const n = eqNorm(name);
+    if(!n) return [];
+    const keys = [];
+    ARTIST_MAP.forEach(a => { if(eqNorm(a.name) === n && !keys.includes(a.key)) keys.push(a.key); });
+    return keys.map(k => ({ key: k, label: PRESETS[k].label, color: PRESETS[k].color, folders: PRESETS[k].folders || [] }));
+  },
+  // which of these artists have / lack a preset
+  coverage(names){
+    const covered = [], missing = [];
+    [...new Set((names || []).filter(Boolean))].forEach(nm => (window.EQ_API.lookup(nm).length ? covered : missing).push(nm));
+    return { covered, missing };
+  },
+  counts(){
+    return { presets: Object.keys(PRESETS).length, artists: new Set(ARTIST_MAP.map(a => eqNorm(a.name))).size };
+  },
+  // drive the search box from outside
+  show(query){
+    searchEl.value = String(query || '');
+    if(folderTreeEl.style.display !== 'none'){ folderToggleEl.click(); }
+    search(searchEl.value);
+    window.scrollTo({ top: 0 });
+  }
+};
+window.addEventListener('message', e => {
+  if(e.origin !== window.location.origin) return;
+  if(e.data && e.data.type === 'eq:show') window.EQ_API.show(e.data.query);
+});
+try {
+  if(window.parent && window.parent !== window){
+    window.parent.postMessage({ type: 'eq:ready', version: EQ_VERSION }, window.location.origin);
+  }
+} catch(err) { /* opened from file:// - no host to notify */ }
 </script>
 </body>
 </html>

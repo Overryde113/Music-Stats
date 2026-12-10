@@ -1,0 +1,54 @@
+# Stamps app-manifest.json every time you publish a change, so the Music Stats App
+# can (a) tell you "a newer version was published", (b) reload the EQ page when
+# eq-finder.html changes, and (c) re-fetch data/music_stats_data.json when it changes.
+name: Update app manifest
+
+on:
+  push:
+    branches: [main, master]
+    paths:
+      - "index.html"
+      - "eq-finder.html"
+      - "watchlist.html"
+      - "data/**"
+
+permissions:
+  contents: write
+
+jobs:
+  manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build app-manifest.json
+        run: |
+          python3 - <<'PY'
+          import hashlib, json, os
+          from datetime import datetime, timezone
+          def h(path):
+              if not os.path.exists(path):
+                  return None
+              return hashlib.sha1(open(path, "rb").read()).hexdigest()[:10]
+          manifest = {
+              "built": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+              "app": h("index.html"),
+              "eq": h("eq-finder.html"),
+              "data": h("data/music_stats_data.json"),
+              "watchlist": h("watchlist.html"),
+          }
+          json.dump(manifest, open("app-manifest.json", "w"), indent=1)
+          print(manifest)
+          PY
+
+      - name: Commit manifest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add app-manifest.json
+          if git diff --cached --quiet; then
+            echo "manifest unchanged"
+          else
+            git commit -m "chore: update app manifest [skip ci]"
+            git push
+          fi
